@@ -1,0 +1,17 @@
+The Omar Khayyam Poems app is a mobile application designed to offer users a delightful and immersive experience of reading and exploring the timeless poetry of Omar Khayyam. With its user-friendly interface and visually pleasing design, the app aims to replicate the experience of reading a book of poems while leveraging the advantages of a digital platform.
+
+When users launch the app, they are greeted with a main screen featuring a HorizontalPager component. This component acts as the primary navigation mechanism, allowing users to swipe horizontally between different poems. This intuitive feature mimics the sensation of turning pages in a physical book, creating a seamless and engaging browsing experience.
+
+Each poem within the HorizontalPager is presented in a Card component, reminiscent of book pages. The Card encapsulates the core content of each poem, including the poem text, a poem number, and a divider. The poem text takes center stage, displayed prominently for easy reading and appreciation. Positioned above the poem, the poem number serves as a clear reference point, similar to page numbers in a book. The divider visually separates the poem number from the poem text, ensuring a neat and organized presentation.
+
+The poem text is elegantly rendered using the Text component. This component prioritizes readability and aesthetics, presenting the verses or stanzas of the poem in a format that is both visually pleasing and comfortable to read. The typography and formatting of the poem text are carefully crafted to align with the app's overall theme and visual appeal, further enhancing the immersive reading experience.
+
+To add a touch of visual sophistication, subtle animations and effects are incorporated into the app. When users swipe between poems, the HorizontalPager component gracefully transitions between pages, creating a seamless and captivating browsing experience. A page indicator at the bottom of the screen helps users track their progress and provides a visual representation of the total number of poems available.
+
+The app also includes a SearchBar component positioned above the HorizontalPager. This search functionality enables users to enter a part of the poem they are looking for, ranging from a few characters to a sentence. As users type their search queries, the HorizontalPager dynamically populates with relevant search results, allowing users to effortlessly discover and explore poems based on their interests.
+
+Additionally, two FloatingActionButton elements are present at the bottom right corner of the screen. The lower FloatingActionButton triggers the functionality to navigate to a random poem, providing users with a serendipitous reading experience. The upper FloatingActionButton allows users to easily share their favorite verses by sharing the currently displayed poem with others.
+
+The app takes localization into account and supports multiple languages, including Persian and Arabic. For languages written right-to-left (RTL), the app's UI layout is appropriately mirrored, with elements aligned to the right side of the screen, and the text direction set to RTL.
+
+Overall, the Omar Khayyam poems app offers a visually pleasing, intuitive, and immersive experience for users to explore, read, search, and share the beautiful poetry of Omar Khayyam. Its carefully designed components, interactive features, and thoughtful implementation aim to bring the joy of poetry into the digital realm while paying homage to the rich cultural heritage of Omar Khayyam's works.
